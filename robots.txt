@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://langsxcode.my.id/sitemap.xml
