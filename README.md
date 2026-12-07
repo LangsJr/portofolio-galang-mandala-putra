@@ -4,7 +4,7 @@ Website portofolio Galang Mandala Putra — pelajar yang ingin menjadi web devel
 
 ## Isi
 
-- Hero: foto asli Galang, nama, peran, statistik (18 tahun, 5 proyek, 5+ klien)
+- Hero: foto Uta, nama, peran, statistik (18 tahun, 5 proyek, 5+ klien)
 - Proyek: DowTik (https://tiktokdownloader.biz.id/), ManhDes (https://manhdes.biz.id/), Langs Store (https://langsstore.my.id/), Ruang (https://ruang-gamma.vercel.app/)
 - Pendidikan & Keahlian, Proses Kerja (Ide–Desain–Bangun–Uji–Deploy)
 - Kontak: email rm594458@gmail.com, WhatsApp 0851-3554-8128, Instagram [@langskwce](https://www.instagram.com/langskwce), TikTok [@langsslowedd](https://www.tiktok.com/@langsslowedd), lokasi Purwakarta, Jawa Barat, Indonesia
@@ -14,6 +14,10 @@ Website portofolio Galang Mandala Putra — pelajar yang ingin menjadi web devel
 - `index.html` — satu file halaman (CSS inline)
 - `logo.png` — logo bintang Galang
 - `uta.jpg` — karakter anime Uta sebagai foto hero (foto Galang dihapus dari situs atas permintaan user)
+- `tiktok-logo.jpg` — logo TikTok untuk kartu DowTik
+- `manhdes-logo.jpg` — logo ManhDes untuk kartu ManhDes
+- `alight-logo.jpg` — logo Alight Motion untuk kartu Langs Store
+- `ruang.jpg` — foto ruang kerja untuk kartu Ruang
 - `fonts/` — font self-hosted (Anton, Caveat, Inter — woff2 latin)
 
 ## Deploy

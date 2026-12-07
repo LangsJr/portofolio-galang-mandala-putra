@@ -166,9 +166,10 @@
       }
       .pcard:hover { transform: translateY(-4px); border-color: var(--red); }
       .pcard .art {
-        aspect-ratio: 4 / 4.4; display: flex; flex-direction: column; justify-content: space-between;
-        padding: 1.1rem; position: relative; overflow: hidden;
+        aspect-ratio: 4 / 3; display: block; position: relative; overflow: hidden; background: #000;
       }
+      .pcard .art img { display: block; width: 100%; height: 100%; object-fit: contain; }
+      .pcard .art img.cover { object-fit: cover; }
       .pcard .art .word {
         font-family: "Anton", sans-serif; text-transform: uppercase;
         font-size: clamp(2rem, 3.4vw, 2.9rem); line-height: .92; letter-spacing: .01em;
@@ -325,9 +326,7 @@
           <div class="proj-grid">
             <a class="pcard reveal" href="https://tiktokdownloader.biz.id/" target="_blank" rel="noopener">
               <span class="art">
-                <span class="mark" aria-hidden="true">✦</span>
-                <span class="word">Dow<small>Tik</small></span>
-                <span class="tag">Alat Unduh Video</span>
+                <img src="tiktok-logo.jpg" alt="Logo TikTok" width="626" height="626" loading="lazy" />
               </span>
               <span class="body">
                 <span class="row"><span class="no">01</span><h3>DowTik</h3></span>
@@ -338,9 +337,7 @@
             </a>
             <a class="pcard light reveal" style="--d:90ms" href="https://manhdes.biz.id/" target="_blank" rel="noopener">
               <span class="art">
-                <span class="mark" aria-hidden="true">✦</span>
-                <span class="word">Manh<small>Des</small></span>
-                <span class="tag">Situs Baca Online</span>
+                <img src="manhdes-logo.jpg" alt="Logo ManhDes" width="1200" height="675" loading="lazy" />
               </span>
               <span class="body">
                 <span class="row"><span class="no">02</span><h3>ManhDes</h3></span>
@@ -351,9 +348,7 @@
             </a>
             <a class="pcard reveal" style="--d:180ms" href="https://langsstore.my.id/" target="_blank" rel="noopener">
               <span class="art">
-                <span class="mark" aria-hidden="true">✦</span>
-                <span class="word">Langs<small>Store</small></span>
-                <span class="tag">Toko Produk Digital</span>
+                <img src="alight-logo.jpg" alt="Logo Alight Motion" width="512" height="512" loading="lazy" />
               </span>
               <span class="body">
                 <span class="row"><span class="no">03</span><h3>Langs Store</h3></span>
@@ -364,9 +359,7 @@
             </a>
             <a class="pcard reveal" style="--d:270ms" href="https://ruang-gamma.vercel.app/" target="_blank" rel="noopener">
               <span class="art">
-                <span class="mark" aria-hidden="true">✦</span>
-                <span class="word solo">Ruang</span>
-                <span class="tag">Ruang Kerja</span>
+                <img class="cover" src="ruang.jpg" alt="Ruang kerja dengan rak buku, kursi kulit, dan laptop di atas meja" width="736" height="1244" loading="lazy" />
               </span>
               <span class="body">
                 <span class="row"><span class="no">04</span><h3>Ruang</h3></span>
