@@ -144,8 +144,21 @@
         background: linear-gradient(180deg, rgba(225, 6, 0, .28), rgba(225, 6, 0, .04) 42%, rgba(5, 5, 5, .12) 68%, rgba(5, 5, 5, .88));
       }
       .portrait figcaption {
-        position: absolute; left: 1rem; bottom: .9rem; z-index: 1;
+        position: absolute; right: 1rem; bottom: .9rem; z-index: 1;
         font-size: .78rem; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #fff;
+      }
+      .portrait-wrap { position: relative; margin: 0 0 22px; }
+      .uta {
+        position: absolute; left: -14px; bottom: -22px; z-index: 2;
+        width: clamp(118px, 32%, 168px); margin: 0; padding: 6px 6px 2px;
+        background: #fff; transform: rotate(-5deg);
+        box-shadow: 0 12px 28px rgba(0, 0, 0, .65), 0 0 0 1px var(--red), 0 0 28px rgba(225, 6, 0, .45);
+      }
+      .uta-img { display: block; aspect-ratio: 1 / 1; overflow: hidden; }
+      .uta-img img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 18%; }
+      .uta figcaption {
+        font-family: "Anton", sans-serif; color: #0a0a0a; text-align: center;
+        font-size: .85rem; letter-spacing: .14em; padding: .3rem 0 .15rem;
       }
       .side-note { color: var(--muted); font-size: .95rem; margin: 0; max-width: 26rem; }
       .side-note strong { color: var(--ink); }
@@ -307,10 +320,16 @@
               </div>
             </div>
             <div class="hero-side reveal" style="--d:120ms">
-              <figure class="portrait">
-                <img src="galang.jpg" alt="Foto Galang Mandala Putra" width="1080" height="2436" />
-                <figcaption>Galang Mandala Putra — 2026</figcaption>
-              </figure>
+              <div class="portrait-wrap">
+                <figure class="portrait">
+                  <img src="galang.jpg" alt="Foto Galang Mandala Putra" width="1080" height="2436" />
+                  <figcaption>Galang Mandala Putra — 2026</figcaption>
+                </figure>
+                <figure class="uta">
+                  <span class="uta-img"><img src="uta.jpg" alt="Karakter anime Uta berambut merah putih memakai headphone" width="600" height="1066" /></span>
+                  <figcaption>UTA ✦</figcaption>
+                </figure>
+              </div>
               <p class="side-note">Membangun website yang <strong>cepat, rapi, dan mudah dikelola</strong> — lalu menghidupkannya lewat konten.</p>
               <dl class="stats">
                 <div class="stat"><dt class="lbl">Tahun</dt><dd class="num">18</dd></div>
