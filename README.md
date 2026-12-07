@@ -13,8 +13,7 @@ Website portofolio Galang Mandala Putra — pelajar yang ingin menjadi web devel
 
 - `index.html` — satu file halaman (CSS inline)
 - `logo.png` — logo bintang Galang
-- `galang-cutout.png` — foto Galang dengan latar belakang dihapus (rembg u2net_human_seg), tampil penuh di hero
-- `uta.jpg` — karakter anime Uta sebagai aksen polaroid di hero (bukan pengganti foto Galang)
+- `uta.jpg` — karakter anime Uta sebagai foto hero (foto Galang dihapus dari situs atas permintaan user)
 - `fonts/` — font self-hosted (Anton, Caveat, Inter — woff2 latin)
 
 ## Deploy
