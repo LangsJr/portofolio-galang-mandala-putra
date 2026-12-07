@@ -7,6 +7,7 @@
     <meta name="description" content="Portofolio Galang Mandala Putra — pelajar yang ingin menjadi web developer. Proyek: DowTik, ManhDes, Langs Store, dan Ruang." />
     <link rel="icon" href="logo.png" />
     <title>Galang Mandala Putra — Web Developer &amp; Content Creator</title>
+    <noscript><style>.reveal { opacity: 1 !important; transform: none !important; }</style></noscript>
     <style>
       @font-face { font-family: 'Anton'; font-style: normal; font-weight: 400; font-display: swap; src: url('fonts/anton-400.woff2') format('woff2'); }
       @font-face { font-family: 'Caveat'; font-style: normal; font-weight: 400 700; font-display: swap; src: url('fonts/caveat.woff2') format('woff2'); }
@@ -45,6 +46,13 @@
       .script { font-family: "Caveat", cursive; }
       .wrap { width: min(1240px, 100% - 2rem); margin-inline: auto; }
       a:focus-visible, button:focus-visible { outline: 2px solid var(--red-bright); outline-offset: 3px; }
+
+      /* ---------- Reveal on scroll (subtle, 300ms) ---------- */
+      .reveal { opacity: 0; transform: translateY(18px); transition: opacity 300ms ease, transform 300ms cubic-bezier(.22, .61, .36, 1); transition-delay: var(--d, 0ms); will-change: opacity, transform; }
+      .reveal.visible { opacity: 1; transform: none; }
+      @media (prefers-reduced-motion: reduce) {
+        .reveal { opacity: 1; transform: none; transition: none; }
+      }
 
       .skip { position: absolute; left: -9999px; top: 0; background: var(--red); color: #fff; padding: .75rem 1.25rem; z-index: 100; font-weight: 700; text-decoration: none; }
       .skip:focus { left: 0; }
@@ -287,7 +295,7 @@
           </div>
           <div class="giant" aria-hidden="true">PORTFOLIO</div>
           <div class="hero-grid">
-            <div class="hero-copy">
+            <div class="hero-copy reveal">
               <p class="script">Halo, saya</p>
               <h1>Galang<br />Mandala<br /><span class="r">Putra</span></h1>
               <p class="role">Web Developer &amp; Content Creator</p>
@@ -298,7 +306,7 @@
                 <a class="btn ghost" href="#kontak">Hubungi Saya</a>
               </div>
             </div>
-            <div class="hero-side">
+            <div class="hero-side reveal" style="--d:120ms">
               <figure class="portrait">
                 <img src="galang.jpg" alt="Foto Galang Mandala Putra" width="1080" height="2436" />
                 <figcaption>Galang Mandala Putra — 2026</figcaption>
@@ -317,12 +325,12 @@
       <!-- Projects -->
       <section class="block" id="proyek" aria-labelledby="proyek-h">
         <div class="wrap">
-          <div class="sec-head">
+          <div class="sec-head reveal">
             <h2 id="proyek-h">Proyek <em>Pilihan</em></h2>
             <p class="note">4 proyek live <i aria-hidden="true">✦</i> Bisa langsung dikunjungi</p>
           </div>
           <div class="proj-grid">
-            <a class="pcard" href="https://tiktokdownloader.biz.id/" target="_blank" rel="noopener">
+            <a class="pcard reveal" href="https://tiktokdownloader.biz.id/" target="_blank" rel="noopener">
               <span class="art">
                 <span class="mark" aria-hidden="true">✦</span>
                 <span class="word">Dow<small>Tik</small></span>
@@ -335,7 +343,7 @@
                 <span class="go">Kunjungi →</span>
               </span>
             </a>
-            <a class="pcard light" href="https://manhdes.biz.id/" target="_blank" rel="noopener">
+            <a class="pcard light reveal" style="--d:90ms" href="https://manhdes.biz.id/" target="_blank" rel="noopener">
               <span class="art">
                 <span class="mark" aria-hidden="true">✦</span>
                 <span class="word">Manh<small>Des</small></span>
@@ -348,7 +356,7 @@
                 <span class="go">Kunjungi →</span>
               </span>
             </a>
-            <a class="pcard" href="https://langsstore.my.id/" target="_blank" rel="noopener">
+            <a class="pcard reveal" style="--d:180ms" href="https://langsstore.my.id/" target="_blank" rel="noopener">
               <span class="art">
                 <span class="mark" aria-hidden="true">✦</span>
                 <span class="word">Langs<small>Store</small></span>
@@ -361,7 +369,7 @@
                 <span class="go">Kunjungi →</span>
               </span>
             </a>
-            <a class="pcard" href="https://ruang-gamma.vercel.app/" target="_blank" rel="noopener">
+            <a class="pcard reveal" style="--d:270ms" href="https://ruang-gamma.vercel.app/" target="_blank" rel="noopener">
               <span class="art">
                 <span class="mark" aria-hidden="true">✦</span>
                 <span class="word solo">Ruang</span>
@@ -382,7 +390,7 @@
       <section class="block alt" id="keahlian" aria-labelledby="keahlian-h">
         <div class="wrap">
           <div class="trio">
-            <div class="panel">
+            <div class="panel reveal">
               <h3 id="keahlian-h">Pendidikan <em>&amp;</em> Keahlian</h3>
               <div class="edu">
                 <p class="kicker">Pendidikan</p>
@@ -395,7 +403,7 @@
                 </ul>
               </div>
             </div>
-            <div class="panel" id="proses">
+            <div class="panel reveal" style="--d:90ms" id="proses">
               <h3>Proses <em>Kerja</em></h3>
               <ol class="steps">
                 <li>
@@ -435,7 +443,7 @@
                 </li>
               </ol>
             </div>
-            <div class="quote-panel">
+            <div class="quote-panel reveal" style="--d:180ms">
               <span class="q" aria-hidden="true">&ldquo;</span>
               <blockquote>Saya pelajar yang ingin menjadi web developer. Saya belajar dengan membangun — setiap situs live adalah bukti prosesnya.</blockquote>
               <span class="sig">Galang</span>
@@ -447,33 +455,33 @@
       <!-- Contact -->
       <section class="block" id="kontak" aria-labelledby="kontak-h">
         <div class="wrap contact-grid">
-          <div class="contact-copy">
+          <div class="contact-copy reveal">
             <h2 id="kontak-h">Mari<br />Bekerja<br /><em>Sama</em></h2>
             <p>Punya proyek website yang ingin dibangun, atau butuh konten untuk brand dan media sosial Anda? Hubungi saya langsung lewat kanal di bawah ini.</p>
             <p class="avail"><span class="dot" aria-hidden="true"></span> Tersedia untuk proyek</p>
           </div>
           <div class="contact-rows">
-            <a href="mailto:rm594458@gmail.com">
+            <a class="reveal" href="mailto:rm594458@gmail.com">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2" /><path d="m22 7-10 6L2 7" /></svg></span>
               <span><small>Email</small><strong>rm594458@gmail.com</strong></span>
             </a>
-            <a href="https://wa.me/6285135548128" target="_blank" rel="noopener">
+            <a class="reveal" style="--d:70ms" href="https://wa.me/6285135548128" target="_blank" rel="noopener">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.4A8.5 8.5 0 1 1 21 11.5Z" /><path d="M9 9.5c.5 2.5 3 5 5.5 5.5l1-1.5-2-1.5-1 .5c-.8-.5-1.5-1.2-2-2l.5-1-1.5-2-1.5 1Z" /></svg></span>
               <span><small>WhatsApp</small><strong>0851-3554-8128</strong></span>
             </a>
-            <a href="https://www.instagram.com/langskwce" target="_blank" rel="noopener">
+            <a class="reveal" style="--d:140ms" href="https://www.instagram.com/langskwce" target="_blank" rel="noopener">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" /><circle cx="12" cy="12" r="4" /><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none" /></svg></span>
               <span><small>Instagram</small><strong>@langskwce</strong></span>
             </a>
-            <a href="https://www.tiktok.com/@langsslowedd" target="_blank" rel="noopener">
+            <a class="reveal" style="--d:210ms" href="https://www.tiktok.com/@langsslowedd" target="_blank" rel="noopener">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4c.6 2.5 2.4 4.3 5 4.5" /></svg></span>
               <span><small>TikTok</small><strong>@langsslowedd</strong></span>
             </a>
-            <a href="https://www.google.com/maps/search/?api=1&amp;query=Purwakarta+Jawa+Barat+Indonesia" target="_blank" rel="noopener">
+            <a class="reveal" style="--d:280ms" href="https://www.google.com/maps/search/?api=1&amp;query=Purwakarta+Jawa+Barat+Indonesia" target="_blank" rel="noopener">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12S4 16 4 10a8 8 0 1 1 16 0Z" /><circle cx="12" cy="10" r="3" /></svg></span>
               <span><small>Lokasi</small><strong>Purwakarta, Jawa Barat, Indonesia</strong></span>
             </a>
-            <a href="https://langsxcode.my.id/" target="_blank" rel="noopener">
+            <a class="reveal" style="--d:350ms" href="https://langsxcode.my.id/" target="_blank" rel="noopener">
               <span class="icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9" /><path d="M3 12h18M12 3c2.5 2.6 3.8 5.7 3.8 9S14.5 18.4 12 21c-2.5-2.6-3.8-5.7-3.8-9S9.5 5.6 12 3Z" /></svg></span>
               <span><small>Website</small><strong>langsxcode.my.id</strong></span>
             </a>
@@ -483,10 +491,25 @@
     </main>
 
     <footer class="site">
-      <div class="wrap">
+      <div class="wrap reveal">
         <p>© 2026 <strong>Galang Mandala Putra</strong> — Web Developer &amp; Content Creator.</p>
         <p class="mono">Dibangun dengan HTML · CSS · JavaScript</p>
       </div>
     </footer>
+    <script>
+      (function () {
+        var els = document.querySelectorAll('.reveal');
+        if (!('IntersectionObserver' in window) || window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+          els.forEach(function (el) { el.classList.add('visible'); });
+          return;
+        }
+        var io = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) { entry.target.classList.add('visible'); io.unobserve(entry.target); }
+          });
+        }, { threshold: 0.1 });
+        els.forEach(function (el) { io.observe(el); });
+      })();
+    </script>
   </body>
 </html>
